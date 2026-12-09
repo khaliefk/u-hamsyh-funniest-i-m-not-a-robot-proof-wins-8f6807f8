@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I bit the same spot inside my cheek I bit yesterday, then blamed the cheek for being there."
+ENTRY = "I bit the same swollen spot inside my cheek from yesterday, then fired my teeth for repeat offenses."
 
 
 def main():
